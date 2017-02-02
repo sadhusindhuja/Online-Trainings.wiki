@@ -1,6 +1,7 @@
 SQL Server Reporting Services (SSRS) is a server-based report generating software system from Microsoft. It is part of suite of Microsoft SQL Server services, including SSAS (SQL Server Analysis Services) and SSIS (SQL Server Integration Services). While SSAS enables users to construct special databases for fast analysis of very large amounts of data, and while SSIS enables users to integrate data from many sources outside Microsoft SQL Server, [SSRS (http://mindmajix.com/ssrs-training) enables users to quickly and easily generate reports from Microsoft SQL Server databases.The SSRS service provides a unique interface into Microsoft Visual Studio so that developers as well as SQL administrators can connect to SQL databases and use SSRS tools to format SQL reports in many complex ways. SSRS also provides a 'Report Builder' tool for less technical IT workers to format SQL reports of lesser complexity.
 
 **The Problem:**
+
 Installing SQL Server Reporting Services is just the first step in building the foundation for a solid Reporting Services instance.  The second step in the process is configuring Reporting Services to conform to the particulars of your environment.  These configurations are made to the RSServer.config file via the Reporting Services Configuration Tool.  This tool is quite similar in concept and practice to the Surface Area Configuration Tool that is utilized to configure the SQL Server Database Services instance post-install. 
 
 The Reporting Services Configuration Tool is very simple to use and once you know what each form affords, you can make quick work of configuring Reporting Services.  However, if not properly used, the tool may also facilitate a quick path to subsequent hours of frustration and frenzied troubleshooting.  The purpose of this tip is to help you with the heavy lifting when it comes to the Reporting Services Configuration Tool.  I'll walk you step-by-step through the tool, explaining what each field is expecting, and what options exist within the tool to properly configure the various configuration files from within the structure of the Reporting Services Configuration tool. 
@@ -18,4 +19,5 @@ I do not know the subtleties of each of your domains, therefore there will be st
 ->Left Pane of SQL Server Reporting Services Configuration Tool
 
 As you proceed through each category, you'll see the status pane on the left side of the Reporting Services Configuration tool change accordingly. 
- For more info: [https://goo.gl/uebxhQ](https://goo.gl/uebxhQ)
+ 
+For more info: [https://goo.gl/uebxhQ](https://goo.gl/uebxhQ)
